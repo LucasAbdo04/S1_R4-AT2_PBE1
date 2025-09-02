@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "titulo": "O Código da Imaginação",
+        "autor": "Larissa Monteiro",
+        "ano": "2022"
+    },
+    {
+        "id": 2,
+        "titulo": "História da Inteligência Artificial",
+        "autor": "Carlos Andrade",
+        "ano": "2025"
+    },
+    {
+        "id": 3,
+        "titulo": "Viagem ao Centro da Internet",
+        "autor": "Mariana Torres",
+        "ano": "2023"
+    },
+    {
+        "id": 4,
+        "titulo": "O Último Guardião da Floresta",
+        "autor": "Felipe Barros",
+        "ano": "2024"
+    },
+    {
+        "id": 5,
+        "titulo": "Receitas para Sobreviver ao Caos",
+        "autor": "Beatriz Nogueira",
+        "ano": "2021"
+    }
+]
